@@ -1,0 +1,10 @@
+{
+  "name": "Mini-expediciones",
+  "short_name": "Expediciones",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1E1A17",
+  "theme_color": "#1E1A17",
+  "lang": "es"
+}

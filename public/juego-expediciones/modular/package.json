@@ -1,0 +1,11 @@
+{
+  "name": "juego-expediciones-prototipo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Primer prototipo jugable del juego de mini-expediciones. Solo local, sin publicar.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}

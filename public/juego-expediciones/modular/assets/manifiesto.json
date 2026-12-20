@@ -1,0 +1,1241 @@
+{
+  "version": "1.0.0",
+  "estilo": "minimalista-fantasia-2d",
+  "cuadricula": {
+    "columnas": 12,
+    "filas": 18,
+    "orientacionHex": "punta-arriba",
+    "tamanoCasillaPx": {
+      "ancho": 128,
+      "alto": 148
+    }
+  },
+  "vistasPrevias": {
+    "lamina": "vista-previa.png",
+    "animaciones": "vista-previa-animaciones.gif"
+  },
+  "heroes": {
+    "humano_masculino": {
+      "raza": "humano",
+      "genero": "masculino",
+      "retrato": "heroes/humano_masculino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/humano_masculino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "humano_femenino": {
+      "raza": "humano",
+      "genero": "femenino",
+      "retrato": "heroes/humano_femenino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/humano_femenino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "elfo_masculino": {
+      "raza": "elfo",
+      "genero": "masculino",
+      "retrato": "heroes/elfo_masculino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/elfo_masculino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "elfo_femenino": {
+      "raza": "elfo",
+      "genero": "femenino",
+      "retrato": "heroes/elfo_femenino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/elfo_femenino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "angel_masculino": {
+      "raza": "angel",
+      "genero": "masculino",
+      "retrato": "heroes/angel_masculino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/angel_masculino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "angel_femenino": {
+      "raza": "angel",
+      "genero": "femenino",
+      "retrato": "heroes/angel_femenino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/angel_femenino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "demonio_masculino": {
+      "raza": "demonio",
+      "genero": "masculino",
+      "retrato": "heroes/demonio_masculino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/demonio_masculino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "demonio_femenino": {
+      "raza": "demonio",
+      "genero": "femenino",
+      "retrato": "heroes/demonio_femenino_retrato.png",
+      "retratoTamano": {
+        "ancho": 256,
+        "alto": 256
+      },
+      "hojaSprites": "heroes/demonio_femenino_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    }
+  },
+  "enemigos": {
+    "merodeador": {
+      "nombre": "Merodeador",
+      "elite": false,
+      "hojaSprites": "enemigos/merodeador_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "lobo": {
+      "nombre": "Lobo",
+      "elite": false,
+      "hojaSprites": "enemigos/lobo_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "bandido": {
+      "nombre": "Bandido",
+      "elite": false,
+      "hojaSprites": "enemigos/bandido_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "golem": {
+      "nombre": "Gólem",
+      "elite": false,
+      "hojaSprites": "enemigos/golem_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "espectro": {
+      "nombre": "Espectro",
+      "elite": false,
+      "hojaSprites": "enemigos/espectro_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    },
+    "guardianSalida": {
+      "nombre": "Guardián de la salida",
+      "elite": true,
+      "hojaSprites": "enemigos/guardianSalida_sprites.png",
+      "tamanoHoja": {
+        "ancho": 512,
+        "alto": 640
+      },
+      "tamanoFotograma": {
+        "ancho": 128,
+        "alto": 128
+      },
+      "animaciones": {
+        "reposo": {
+          "fila": 0,
+          "fotogramas": 4,
+          "fps": 4,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "movimiento": {
+          "fila": 1,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": true,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "ataque": {
+          "fila": 2,
+          "fotogramas": 4,
+          "fps": 10,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "danio": {
+          "fila": 3,
+          "fotogramas": 3,
+          "fps": 12,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        },
+        "muerte": {
+          "fila": 4,
+          "fotogramas": 4,
+          "fps": 6,
+          "repite": false,
+          "anchoFotograma": 128,
+          "altoFotograma": 128
+        }
+      }
+    }
+  },
+  "regiones": {
+    "pradera": {
+      "idCodigo": "pradera",
+      "letra": "A",
+      "nombreVisual": "Bosque de fantasía",
+      "paleta": [
+        "#4A985C",
+        "#307042",
+        "#E8C568",
+        "#A675E8"
+      ],
+      "notas": "Hierba esmeralda, flores/setas tenues, río azul claro y árboles frondosos.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/pradera/vacia_1.png",
+        "vacia_2": "regiones/pradera/vacia_2.png",
+        "vacia_3": "regiones/pradera/vacia_3.png",
+        "montana": "regiones/pradera/montana.png",
+        "colina": "regiones/pradera/colina.png",
+        "camino": "regiones/pradera/camino.png",
+        "rio": "regiones/pradera/rio.png",
+        "bosque": "regiones/pradera/bosque.png",
+        "bosque_talado": "regiones/pradera/bosque_talado.png",
+        "cofre_camino": "regiones/pradera/cofre_camino.png",
+        "cofre_central": "regiones/pradera/cofre_central.png",
+        "edificio": "regiones/pradera/edificio.png",
+        "extraccion_superior": "regiones/pradera/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/pradera/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/pradera/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/pradera/extraccion_lateral_sellada.png",
+        "niebla": "regiones/pradera/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/pradera/conexiones/camino_centro.png",
+          "lado_0": "regiones/pradera/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/pradera/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/pradera/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/pradera/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/pradera/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/pradera/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/pradera/conexiones/rio_centro.png",
+          "lado_0": "regiones/pradera/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/pradera/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/pradera/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/pradera/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/pradera/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/pradera/conexiones/rio_lado_5.png"
+        }
+      }
+    },
+    "bosque": {
+      "idCodigo": "bosque",
+      "letra": "B",
+      "nombreVisual": "Desierto",
+      "paleta": [
+        "#E4BA68",
+        "#C49448",
+        "#3AB6BA"
+      ],
+      "notas": "Dunas ocre, oasis turquesa en río, palmeras y cactus altos en bosque.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/bosque/vacia_1.png",
+        "vacia_2": "regiones/bosque/vacia_2.png",
+        "vacia_3": "regiones/bosque/vacia_3.png",
+        "montana": "regiones/bosque/montana.png",
+        "colina": "regiones/bosque/colina.png",
+        "camino": "regiones/bosque/camino.png",
+        "rio": "regiones/bosque/rio.png",
+        "bosque": "regiones/bosque/bosque.png",
+        "bosque_talado": "regiones/bosque/bosque_talado.png",
+        "cofre_camino": "regiones/bosque/cofre_camino.png",
+        "cofre_central": "regiones/bosque/cofre_central.png",
+        "edificio": "regiones/bosque/edificio.png",
+        "extraccion_superior": "regiones/bosque/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/bosque/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/bosque/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/bosque/extraccion_lateral_sellada.png",
+        "niebla": "regiones/bosque/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/bosque/conexiones/camino_centro.png",
+          "lado_0": "regiones/bosque/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/bosque/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/bosque/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/bosque/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/bosque/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/bosque/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/bosque/conexiones/rio_centro.png",
+          "lado_0": "regiones/bosque/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/bosque/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/bosque/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/bosque/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/bosque/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/bosque/conexiones/rio_lado_5.png"
+        }
+      }
+    },
+    "montanas": {
+      "idCodigo": "montanas",
+      "letra": "C",
+      "nombreVisual": "Nieve",
+      "paleta": [
+        "#E2EEF8",
+        "#B9D2E6",
+        "#68B6E8"
+      ],
+      "notas": "Nieve y azul hielo, río helado y abetos nevados.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/montanas/vacia_1.png",
+        "vacia_2": "regiones/montanas/vacia_2.png",
+        "vacia_3": "regiones/montanas/vacia_3.png",
+        "montana": "regiones/montanas/montana.png",
+        "colina": "regiones/montanas/colina.png",
+        "camino": "regiones/montanas/camino.png",
+        "rio": "regiones/montanas/rio.png",
+        "bosque": "regiones/montanas/bosque.png",
+        "bosque_talado": "regiones/montanas/bosque_talado.png",
+        "cofre_camino": "regiones/montanas/cofre_camino.png",
+        "cofre_central": "regiones/montanas/cofre_central.png",
+        "edificio": "regiones/montanas/edificio.png",
+        "extraccion_superior": "regiones/montanas/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/montanas/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/montanas/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/montanas/extraccion_lateral_sellada.png",
+        "niebla": "regiones/montanas/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/montanas/conexiones/camino_centro.png",
+          "lado_0": "regiones/montanas/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/montanas/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/montanas/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/montanas/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/montanas/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/montanas/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/montanas/conexiones/rio_centro.png",
+          "lado_0": "regiones/montanas/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/montanas/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/montanas/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/montanas/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/montanas/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/montanas/conexiones/rio_lado_5.png"
+        }
+      }
+    },
+    "pantano": {
+      "idCodigo": "pantano",
+      "letra": "D",
+      "nombreVisual": "Pantano",
+      "paleta": [
+        "#68764E",
+        "#4A5638",
+        "#486A4A"
+      ],
+      "notas": "Barro oliva, agua verdosa con nenúfares y árboles muertos retorcidos.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/pantano/vacia_1.png",
+        "vacia_2": "regiones/pantano/vacia_2.png",
+        "vacia_3": "regiones/pantano/vacia_3.png",
+        "montana": "regiones/pantano/montana.png",
+        "colina": "regiones/pantano/colina.png",
+        "camino": "regiones/pantano/camino.png",
+        "rio": "regiones/pantano/rio.png",
+        "bosque": "regiones/pantano/bosque.png",
+        "bosque_talado": "regiones/pantano/bosque_talado.png",
+        "cofre_camino": "regiones/pantano/cofre_camino.png",
+        "cofre_central": "regiones/pantano/cofre_central.png",
+        "edificio": "regiones/pantano/edificio.png",
+        "extraccion_superior": "regiones/pantano/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/pantano/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/pantano/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/pantano/extraccion_lateral_sellada.png",
+        "niebla": "regiones/pantano/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/pantano/conexiones/camino_centro.png",
+          "lado_0": "regiones/pantano/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/pantano/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/pantano/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/pantano/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/pantano/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/pantano/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/pantano/conexiones/rio_centro.png",
+          "lado_0": "regiones/pantano/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/pantano/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/pantano/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/pantano/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/pantano/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/pantano/conexiones/rio_lado_5.png"
+        }
+      }
+    },
+    "baldias": {
+      "idCodigo": "baldias",
+      "letra": "E",
+      "nombreVisual": "Infierno",
+      "paleta": [
+        "#3E3236",
+        "#261E22",
+        "#F4601A",
+        "#FFCE4A"
+      ],
+      "notas": "Roca volcánica oscura, ríos de lava y árboles quemados con brasas.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/baldias/vacia_1.png",
+        "vacia_2": "regiones/baldias/vacia_2.png",
+        "vacia_3": "regiones/baldias/vacia_3.png",
+        "montana": "regiones/baldias/montana.png",
+        "colina": "regiones/baldias/colina.png",
+        "camino": "regiones/baldias/camino.png",
+        "rio": "regiones/baldias/rio.png",
+        "bosque": "regiones/baldias/bosque.png",
+        "bosque_talado": "regiones/baldias/bosque_talado.png",
+        "cofre_camino": "regiones/baldias/cofre_camino.png",
+        "cofre_central": "regiones/baldias/cofre_central.png",
+        "edificio": "regiones/baldias/edificio.png",
+        "extraccion_superior": "regiones/baldias/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/baldias/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/baldias/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/baldias/extraccion_lateral_sellada.png",
+        "niebla": "regiones/baldias/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/baldias/conexiones/camino_centro.png",
+          "lado_0": "regiones/baldias/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/baldias/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/baldias/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/baldias/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/baldias/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/baldias/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/baldias/conexiones/rio_centro.png",
+          "lado_0": "regiones/baldias/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/baldias/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/baldias/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/baldias/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/baldias/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/baldias/conexiones/rio_lado_5.png"
+        }
+      }
+    },
+    "ruinas": {
+      "idCodigo": "ruinas",
+      "letra": "F",
+      "nombreVisual": "Ruinas antiguas",
+      "paleta": [
+        "#868A80",
+        "#666A62",
+        "#4C94A2",
+        "#C9AE68"
+      ],
+      "notas": "Losas de piedra gris con musgo, canales de piedra y columnas con árboles.",
+      "orientacionHex": "punta-arriba",
+      "tamanoCasilla": {
+        "ancho": 128,
+        "alto": 148
+      },
+      "casillas": {
+        "vacia_1": "regiones/ruinas/vacia_1.png",
+        "vacia_2": "regiones/ruinas/vacia_2.png",
+        "vacia_3": "regiones/ruinas/vacia_3.png",
+        "montana": "regiones/ruinas/montana.png",
+        "colina": "regiones/ruinas/colina.png",
+        "camino": "regiones/ruinas/camino.png",
+        "rio": "regiones/ruinas/rio.png",
+        "bosque": "regiones/ruinas/bosque.png",
+        "bosque_talado": "regiones/ruinas/bosque_talado.png",
+        "cofre_camino": "regiones/ruinas/cofre_camino.png",
+        "cofre_central": "regiones/ruinas/cofre_central.png",
+        "edificio": "regiones/ruinas/edificio.png",
+        "extraccion_superior": "regiones/ruinas/extraccion_superior.png",
+        "extraccion_superior_sellada": "regiones/ruinas/extraccion_superior_sellada.png",
+        "extraccion_lateral": "regiones/ruinas/extraccion_lateral.png",
+        "extraccion_lateral_sellada": "regiones/ruinas/extraccion_lateral_sellada.png",
+        "niebla": "regiones/ruinas/niebla.png"
+      },
+      "conexiones": {
+        "descripcion": "Piezas para que el camino y el río conecten con las casillas vecinas del mismo tipo. Dibuja primero {tipo}_centro.png y encima {tipo}_lado_N.png por cada lado que tenga una casilla vecina del mismo tipo.",
+        "lados": {
+          "0": "borde superior derecho",
+          "1": "borde derecho",
+          "2": "borde inferior derecho",
+          "3": "borde inferior izquierdo",
+          "4": "borde izquierdo",
+          "5": "borde superior izquierdo"
+        },
+        "camino": {
+          "centro": "regiones/ruinas/conexiones/camino_centro.png",
+          "lado_0": "regiones/ruinas/conexiones/camino_lado_0.png",
+          "lado_1": "regiones/ruinas/conexiones/camino_lado_1.png",
+          "lado_2": "regiones/ruinas/conexiones/camino_lado_2.png",
+          "lado_3": "regiones/ruinas/conexiones/camino_lado_3.png",
+          "lado_4": "regiones/ruinas/conexiones/camino_lado_4.png",
+          "lado_5": "regiones/ruinas/conexiones/camino_lado_5.png"
+        },
+        "rio": {
+          "centro": "regiones/ruinas/conexiones/rio_centro.png",
+          "lado_0": "regiones/ruinas/conexiones/rio_lado_0.png",
+          "lado_1": "regiones/ruinas/conexiones/rio_lado_1.png",
+          "lado_2": "regiones/ruinas/conexiones/rio_lado_2.png",
+          "lado_3": "regiones/ruinas/conexiones/rio_lado_3.png",
+          "lado_4": "regiones/ruinas/conexiones/rio_lado_4.png",
+          "lado_5": "regiones/ruinas/conexiones/rio_lado_5.png"
+        }
+      }
+    }
+  },
+  "iconosTamano": {
+    "ancho": 64,
+    "alto": 64
+  },
+  "iconos": {
+    "inventario": "iconos/inventario.png",
+    "nivel": "iconos/nivel.png",
+    "estadisticas": "iconos/estadisticas.png",
+    "refugio": "iconos/refugio.png",
+    "vida": "iconos/vida.png",
+    "turnos": "iconos/turnos.png",
+    "sopa": "iconos/sopa.png",
+    "mejoras": "iconos/mejoras.png",
+    "enemigo_derrotado": "iconos/enemigo_derrotado.png",
+    "sorpresa_guardianSalida": "iconos/sorpresa_guardianSalida.png",
+    "sorpresa_nieblaEspesa": "iconos/sorpresa_nieblaEspesa.png",
+    "sorpresa_tormenta": "iconos/sorpresa_tormenta.png",
+    "sorpresa_emboscada": "iconos/sorpresa_emboscada.png",
+    "sorpresa_cofreMaldito": "iconos/sorpresa_cofreMaldito.png",
+    "sorpresa_terrenoAgrietado": "iconos/sorpresa_terrenoAgrietado.png"
+  }
+}
